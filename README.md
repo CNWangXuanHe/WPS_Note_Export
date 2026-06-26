@@ -1,0 +1,2 @@
+# WPS_Note_Export
+通过解析WPS便签网页端的请求爬取您WPS便签中的日历和便签数据，并且可以以JSON、markdown、PDF等文件格式保存到本地。
