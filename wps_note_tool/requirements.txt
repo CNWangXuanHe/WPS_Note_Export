@@ -1,0 +1,10 @@
+playwright
+pycryptodome
+boto3
+requests
+reportlab
+markdown
+pyinstaller
+pytest
+keyring
+cryptography
